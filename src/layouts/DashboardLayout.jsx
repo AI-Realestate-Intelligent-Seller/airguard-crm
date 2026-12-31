@@ -5,7 +5,6 @@ import Sidebar from '@/components/layout/Sidebar';
 import Topbar from '@/components/layout/Topbar';
 import { useLiveNotifications } from '@/hooks/useLiveNotifications';
 import CommandPalette from '@/components/layout/CommandPalette';
-import KohdaPanel from '@/components/layout/KohdaPanel';
 import { getMetaAsyncThunk } from '@/redux/pagesSlices/metaSlice';
 import { getRolesAsyncThunk } from '@/redux/pagesSlices/roleSlice';
 import { useHotkey } from '@/hooks/useHotkey';
@@ -79,7 +78,6 @@ export default function DashboardLayout() {
         </main>
       </div>
       <CommandPalette open={paletteOpen} onClose={() => setPaletteOpen(false)} />
-      <KohdaPanel />
     </div>
   );
 }
